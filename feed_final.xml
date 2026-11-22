@@ -11890,7 +11890,7 @@ id:61711.
       <param name="Офис">Ярославль</param>
     </offer>
     <offer id="61712">
-      <name>Продажа, Дом, 2-к, 40.15 кв.м, г Буй, ул 1905 года, 15А</name>
+      <name>Продажа, Часть дома, 2-к, 40.15 кв.м, г Буй, ул 1905 года, 15А</name>
       <param name="Тип предложения">Продажа</param>
       <param name="Материал стен">Деревянный</param>
       <param name="Площадь Дома">40.15</param>
@@ -11903,7 +11903,7 @@ id:61711.
       <param name="Email для связи">h.a.r.v.i.e@mail.ru</param>
       <param name="Телефон для связи">79536465446</param>
       <param name="Этажей">1</param>
-      <categoryId>300</categoryId>
+      <categoryId>305</categoryId>
       <price>2600000</price>
       <description>&lt;br /&gt;&#13;
 Предлагается к продаже 1/2 жилого дома с двумя комнатами.&lt;br /&gt;&#13;
@@ -22674,52 +22674,6 @@ id:63407.
       <coordinates lat="57.626560" lon="39.893822"/>
       <param name="Офис">Ярославль</param>
     </offer>
-    <offer id="63426">
-      <name>Аренда, Комната, 4-к, 17.9 кв.м, г Ярославль, ул Труфанова, 36к2</name>
-      <param name="Тип предложения">Аренда</param>
-      <param name="Ремонт">косметический</param>
-      <param name="Этаж">4</param>
-      <param name="Комнат">4</param>
-      <param name="Окна выходят">На улицу</param>
-      <param name="Адрес">Ярославская обл, г Ярославль, ул Труфанова, 36к2</param>
-      <param name="Имя агента">Анастасия Подрезова</param>
-      <param name="Email для связи">nastiya1@yandex.ru</param>
-      <param name="Телефон для связи">79021964742</param>
-      <param name="Общая площадь">17.9</param>
-      <param name="Этаж">4</param>
-      <param name="Этажность">9</param>
-      <categoryId>102</categoryId>
-      <price>10000</price>
-      <description>Коммунальные платежи включены в стоимость.&amp;nbsp;&lt;br /&gt;&#13;
-Сдаётся на длительный срок комната в 4-х комнатной квартире.&lt;br /&gt;&#13;
-В комнате выполнен косметический ремонт.&lt;br /&gt;&#13;
-Места общего пользования в нормальном состояние&lt;br /&gt;&#13;
-&lt;br /&gt;&#13;
-В комнате есть:&lt;br /&gt;&#13;
--&amp;nbsp; диван&lt;br /&gt;&#13;
--&amp;nbsp; шкаф&lt;br /&gt;&#13;
--&amp;nbsp;стол и стул&lt;br /&gt;&#13;
--&amp;nbsp;телевизор&lt;br /&gt;&#13;
--&amp;nbsp;стиральная машина&amp;nbsp;&lt;br /&gt;&#13;
--&amp;nbsp; холодильник.&amp;nbsp;&lt;br /&gt;&#13;
-&lt;br /&gt;&#13;
-В шаговой доступности: магазины, почта, школа, Дикси, Вкусно и Точка, ветеринарная клиника.&lt;br /&gt;&#13;
-&lt;br /&gt;&#13;
-Услуги агентства оплачиваются при заселение.
-id:63426. 
-&amp;nbsp;</description>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpbs3uc1m4k5ki0P6bDAU.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpbq6h2o8cftp45bElV61.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpus32k3f8o3oacknCl16.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpcf0uh13ejktmaULpXVI.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpo1pi6trkrbk14j0FFfn.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpova5n4aldc357V7Q1Z6.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpt3i3vpu3hk328rMcId3.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/php7ika7reoautg56bvU4S.jpeg</picture>
-      <picture>https://progress.vtcrm.ru/uploads/Photos/63426/phpvoq3l9ej91bucCo5ih9.jpeg</picture>
-      <coordinates lat="57.626560" lon="39.893822"/>
-      <param name="Офис">Ярославль</param>
-    </offer>
     <offer id="63427">
       <name>Продажа, Дом, 5-к, 230 кв.м, поселок Заволжье, ул Дальняя, 15</name>
       <param name="Тип предложения">Продажа</param>
@@ -22893,6 +22847,73 @@ id:63430.
       <picture>https://progress.vtcrm.ru/uploads/Photos/63430/phpc2c0728a6mpe57YBwfc.jpeg</picture>
       <picture>https://progress.vtcrm.ru/uploads/Photos/63430/phpda4thf27e7cg73VvIt2.jpeg</picture>
       <picture>https://progress.vtcrm.ru/uploads/Photos/63430/phpdmh9k76ipdv84QFR3l5.jpeg</picture>
+      <coordinates lat="57.626560" lon="39.893822"/>
+      <param name="Офис">Ярославль</param>
+    </offer>
+    <offer id="63431">
+      <name>Продажа, Квартира, 1-к, 43.3 кв.м, Ярославль, улица Елены Колесовой, 26Б</name>
+      <param name="Тип предложения">Продажа</param>
+      <param name="Ремонт">косметический</param>
+      <param name="Этаж">2</param>
+      <param name="Комнат">1</param>
+      <param name="Окна выходят">Во двор</param>
+      <param name="Адрес">Ярославская область, Ярославль, улица Елены Колесовой, 26Б</param>
+      <param name="Имя агента">Василий Тетеревков</param>
+      <param name="Email для связи">teterewkow.v@yandex.ru</param>
+      <param name="Телефон для связи">79108256302</param>
+      <param name="Общая площадь">43.3</param>
+      <param name="Жилая площадь">1</param>
+      <param name="Площадь кухни">10</param>
+      <param name="Этаж">2</param>
+      <param name="Этажность">23</param>
+      <param name="Ипотека">да</param>
+      <categoryId>100</categoryId>
+      <price>5390000</price>
+      <description>&amp;laquo;Уютная, светлая и просторная однушка &amp;mdash; идеальный вариант, чтобы сразу начать жить или получить ликвидный актив.&lt;br /&gt;&#13;
+&lt;strong&gt;Почему это удобно:&lt;/strong&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;В квартире с момента сдачи дома никто не жил &amp;mdash; всё новое, не нужно тратиться на ремонт.&lt;/li&gt;&#13;
+&lt;li&gt;В подарок &amp;mdash; просторная кладовая 3 м&amp;sup2; рядом со входом: те самые метры, которых всегда не хватает!&lt;/li&gt;&#13;
+&lt;li&gt;Счётчик на отопление с пройденной поверкой &amp;mdash; вы будете контролировать расходы и экономить.&lt;/li&gt;&#13;
+&lt;li&gt;Всё, что есть в квартире (мебель, техника), остаётся новому собственнику.&lt;/li&gt;&#13;
+&lt;li&gt;Балкон застеклён, ванная комната в кафеле.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;strong&gt;Про район и безопасность:&lt;/strong&gt;&amp;nbsp;Дом внутри жилого квартала с устоявшейся инфраструктурой. В шаговой доступности детский сад, школа, больницы, парк и торговый центр. Прямо в доме &amp;mdash; продовольственный магазин и пункт выдачи заказов. Территория огорожена, доступ по электронному ключу &amp;mdash; спокойно и безопасно. Транспортная доступность отличная: выезды во всех направлениях.&lt;br /&gt;&#13;
+Не упустите шанс получить готовое решение! Пишите или звоните &amp;mdash; договоримся о просмотре в удобные для вас дни.&amp;raquo;&lt;br /&gt;&#13;
+&lt;br /&gt;&#13;
+Торг после просмотра!!!
+id:63431. 
+&amp;nbsp;</description>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpnb6h5bi821u1fkAVyEM.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php7b1c3hfq107udlbPCBj.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpds23sfpjqidt2fcNg52.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpsmngv48q31oobZYgEir.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php07kn8p9foopd3AIErN9.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpmimtlc318egl9jZv0Y2.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpuh2iloouh0hu4PP9WRR.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpm0k0cb5197pdcwonU9Q.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php6gnp4nqkpvvpekOCsRR.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpc072o6rjrde00O1JCxD.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpv0bcgg1gvmh2erbNHPk.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpc42rd8j70t7neI2Wq8A.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpvklmflkrqnlq3oH9f0A.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpu6kultfmbtnn5xRREk9.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php4c6vkk4c2d5r5VxUIGc.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpi4v0etib3idn0kwiMAy.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php6tcifd1f5ghh9Igmx9O.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpdldlq6mpb4dv7kp3bZs.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php4nmjad8u1hl90uZOowh.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php4d0l5h80gu7m9UqACfI.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpp3joc2be9fvteDc3cRU.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpu3fn3a9kep3q5OsHs5a.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpadbuu3mteaa97gmVIus.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php0ak9vsdlpnbm3Wlq0Ut.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpvduur7prg0hjf7VdtFv.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpanufbe067hdocTdU9IT.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php8hv4hu1vq5lkbbz7fWH.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/phpiceqjcjdrgnq6bHQbz6.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php6613t3qga24g8PrGsde.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63431/php22andccskk8r6CbIOrR.jpeg</picture>
       <coordinates lat="57.626560" lon="39.893822"/>
       <param name="Офис">Ярославль</param>
     </offer>
@@ -45972,7 +45993,7 @@ id:29309.
     <offer id="8bf9fe48-11fc-4c43-83ea-f3d6888000339912de91-3219-4d1f-9523-7fc747196498">
       <categoryId>101</categoryId>
       <name>1-к, 32.4 кв.м, ЖК ЖК Новое Брагино</name>
-      <price>3610511</price>
+      <price>3862000</price>
       <description>ЖК «Новое Брагино» - это современный жилой комплекс, расположенный в динамично развивающемся районе Ярославля. Мы предлагаем комфортное и доступное жилье для тех, кто ценит удобство, безопасность и близость к природе. Современные планировки квартир, благоустроенная территория, развитая инфраструктура и удобная транспортная доступность делают «Новое Брагино» идеальным местом для жизни. Выберите свою идеальную квартиру в ЖК «Новое Брагино» и начните новую жизнь уже сегодня!
 
 Мы предлагаем различные варианты покупки: 
