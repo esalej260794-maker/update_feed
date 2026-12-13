@@ -19529,6 +19529,70 @@ id:63257.
       <coordinates lat="57.626560" lon="39.893822"/>
       <param name="Офис">Ярославль</param>
     </offer>
+    <offer id="63258">
+      <name>Продажа, Квартира, 2-к, 42.9 кв.м, г Ярославль, ул Урицкого, 50</name>
+      <param name="Тип предложения">Продажа</param>
+      <param name="Ремонт">евроремонт</param>
+      <param name="Этаж">3</param>
+      <param name="Комнат">2</param>
+      <param name="Окна выходят">Во двор</param>
+      <param name="Адрес">Ярославская обл, г Ярославль, ул Урицкого, 50</param>
+      <param name="Имя агента">Анастасия Подрезова</param>
+      <param name="Email для связи">nastiya1@yandex.ru</param>
+      <param name="Телефон для связи">79021964742</param>
+      <param name="Общая площадь">42.9</param>
+      <param name="Жилая площадь">28.1</param>
+      <param name="Площадь кухни">6</param>
+      <param name="Этаж">3</param>
+      <param name="Этажность">5</param>
+      <param name="Ипотека">да</param>
+      <categoryId>100</categoryId>
+      <price>4950000</price>
+      <description>Продаётся 2-комнатная квартира в кирпичном доме.&lt;br /&gt;&#13;
+Заезжаешь &amp;mdash; и живёшь: выполнен евроремонт, всё чисто и аккуратно. Зимой порадует тёплый пол в кухне, ванной и коридоре &amp;mdash; уютно и практично, особенно когда домашние ходят босиком.&lt;br /&gt;&#13;
+&lt;br /&gt;&#13;
+&lt;strong&gt;Параметры:&lt;/strong&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;общая площадь &amp;mdash; 42,9 м&amp;sup2;, жилая &amp;mdash; 28,1 м&amp;sup2;;&lt;/li&gt;&#13;
+&lt;li&gt;кухня &amp;mdash; 6 м&amp;sup2;;&lt;/li&gt;&#13;
+&lt;li&gt;этаж 3 из 5, дом кирпичный, 1967 года &amp;mdash; тёплый, стены хорошо держат шум;&lt;/li&gt;&#13;
+&lt;li&gt;потолки 2,5 м;&lt;/li&gt;&#13;
+&lt;li&gt;совмещённый санузел с ванной.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;strong&gt;Что есть:&lt;/strong&gt;&#13;
+&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;тёплый пол в кухне, ванной и коридоре;&lt;/li&gt;&#13;
+&lt;li&gt;мебель и кухонный гарнитур &amp;mdash; остаются по договорённости;&lt;/li&gt;&#13;
+&lt;li&gt;квартира полностью готова к проживанию, вложений не требует.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;strong&gt;Локация:&lt;/strong&gt; Остановка общественного транспорта &amp;mdash; 2 минуты пешком. До магазинов, школы и всей необходимой инфраструктуры &amp;mdash; рукой подать, по городу передвигаться легко.&lt;br /&gt;&#13;
+&lt;br /&gt;&#13;
+&lt;strong&gt;Лёгкая и прозрачная сделка:&lt;/strong&gt;&#13;
+&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;один собственник &amp;mdash; документарная история простая и понятная;&lt;/li&gt;&#13;
+&lt;li&gt;покупка возможна в ипотеку &amp;mdash; поможем подобрать банк и оформить кредит, сопроводим вас на всех этапах;&lt;/li&gt;&#13;
+&lt;li&gt;юридическое сопровождение сделки &amp;mdash; от проверки документов до регистрации права собственности;&lt;/li&gt;&#13;
+&lt;li&gt;на квартиру есть действующая ипотека &amp;mdash; все детали расскажем при обращении, покажем документы.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+Звоните, покажем в удобное время.
+id:63258. 
+&amp;nbsp;</description>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phplz39zv.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phpIJ5aJO.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phpKfAS2G.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phpF1YYCa.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phpnCt4Sw.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/php6ocdGX.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/php3xiuun.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/php1Tx1oS.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phpqPPGex.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/php7d0yvJ.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/63258/phpDWBOfL.jpeg</picture>
+      <coordinates lat="57.626560" lon="39.893822"/>
+      <param name="Офис">Ярославль</param>
+    </offer>
     <offer id="63269">
       <name>Продажа, Квартира, 2-к, 54.9 кв.м, посёлок Красный Бор, 3</name>
       <param name="Тип предложения">Продажа</param>
@@ -25065,6 +25129,67 @@ id:64136.
       <coordinates lat="57.626560" lon="39.893822"/>
       <param name="Офис">Ярославль</param>
     </offer>
+    <offer id="64140">
+      <name>Продажа, Дом, 4-к, 42.1 кв.м, г Буй, ул 9 Января, 50А</name>
+      <param name="Тип предложения">Продажа</param>
+      <param name="Материал стен">Деревянный</param>
+      <param name="Площадь Дома">42.1</param>
+      <param name="Единица измерения площади участка">сотка</param>
+      <param name="Ремонт">Косметический</param>
+      <param name="Разрешенное использование земельного участка">ИЖС</param>
+      <param name="Комнат">4</param>
+      <param name="Адрес">Костромская обл, г Буй, ул 9 Января, 50А</param>
+      <param name="Имя агента">Евгения Серова</param>
+      <param name="Email для связи">evgeniyaserovamaks@yandex.ru</param>
+      <param name="Телефон для связи">79969319171</param>
+      <param name="Этажей">1</param>
+      <categoryId>300</categoryId>
+      <price>2150000</price>
+      <description>Уважаемые покупатели, в продаже ДОМ с ЗЕМЕЛЬНЫМ УЧАСТКОМ!&amp;nbsp;&lt;br /&gt;&#13;
+Год постройки дома: 1962, общая площадь дома 42 кв. м, 12 соток земли.&amp;nbsp;&lt;br /&gt;&#13;
+Дом разделен на две половины, в одной половине проведен газ, имеются пластиковые окна ПВХ, радиаторы отопления.&amp;nbsp;&lt;br /&gt;&#13;
+Функционируют печки в двух половинах.&amp;nbsp;&lt;br /&gt;&#13;
+Выгребная яма, свой колодец.&amp;nbsp;&lt;br /&gt;&#13;
+&lt;br /&gt;&#13;
+Дом находится в очень комфортном районе, рядом больница, школы, магазины продуктового питания, не далеко от дома, река Вёкса (что позволит заниматься рыбалкой)&lt;br /&gt;&#13;
+&lt;br /&gt;&#13;
+На участке имеется баня, хоз. постройки, ягодные насаждения.&lt;br /&gt;&#13;
+&amp;nbsp;
+id:64140. 
+.</description>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php10mbb7kgss6mcUf1vzg.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php1bvs8js11pv3d0zdWaW.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php1phk28knv7lqeCV2cGH.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpqn8evlhb03psfsrf4Dz.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpfppd71c1ar5ddbt97Xa.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/21d1d10b-da9e-460f-9ce4-9663897f5821.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpm2tb4ljg9bca8EgB06l.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpisadb35tdpgueOCYThs.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpksuv4g2fb1ve5PLE8MO.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php4pe5ff8c9nb3dWjKC8H.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpi73860mm2qo07eOngZk.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phph7rl4oml62c7bONvFJu.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php6jvgdpval5umaBG1BXs.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phplt1g64vo57p8fehgSE2.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpeif12v75ffi5aKtVGOb.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpj9l7bpd4p1s323Y1cAG.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php61i0eipc9dj94JPAMk0.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpku5toccr9fvj9uBdtPW.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpfqr8lcb9qqlpcZe2FGw.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpum0quq3tstlb2UrXDjG.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpm13ck74lgg636PCbI0P.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpeb2c9tsiq1t049PsAXx.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpl9ikdhfg6e8g1YUqas8.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php0i2n7g6tkqfj3E90oAP.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpa2phs7qi0ju43spOvqo.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpr5qa6i0dc7fqeLJRwt0.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php2ll41oquni6tb2NoaXw.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phpqn3ndn44ppvdaUANPsu.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/php206cu3mlabm77MqxeyP.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64140/phphqefjlvj496r0xcW5PJ.jpeg</picture>
+      <coordinates lat="57.626560" lon="39.893822"/>
+      <param name="Офис">Буй</param>
+    </offer>
     <offer id="64145">
       <name>Продажа, Квартира, 3-к, 63 кв.м, г Ярославль, ул Серго Орджоникидзе, 18к3</name>
       <param name="Тип предложения">Продажа</param>
@@ -25169,6 +25294,62 @@ id:64149.
       <picture>https://progress.vtcrm.ru/uploads/Photos/64149/phpuhbvmaqjf4hma0bVXr9.jpeg</picture>
       <coordinates lat="57.626560" lon="39.893822"/>
       <param name="Офис">Ярославль</param>
+    </offer>
+    <offer id="64156">
+      <name>Продажа, Квартира, 2-к, 39.2 кв.м, г Буй, ул Пролетариата, 48</name>
+      <param name="Тип предложения">Продажа</param>
+      <param name="Ремонт">евроремонт</param>
+      <param name="Этаж">1</param>
+      <param name="Комнат">2</param>
+      <param name="Адрес">Костромская обл, г Буй, ул Пролетариата, 48</param>
+      <param name="Имя агента">Ольга Торопова</param>
+      <param name="Email для связи">h.a.r.v.i.e@mail.ru</param>
+      <param name="Телефон для связи">79536465446</param>
+      <param name="Общая площадь">39.2</param>
+      <param name="Жилая площадь">7</param>
+      <param name="Площадь кухни">7</param>
+      <param name="Этаж">1</param>
+      <param name="Этажность">2</param>
+      <categoryId>100</categoryId>
+      <price>1600000</price>
+      <description>Уважаемые покупатели, в продаже 2 комнатная квартира.&lt;br /&gt;&#13;
+ПОКУПАТЕЛЯМ В ПОДАРОК ОСТАЕТСЯ ПРАКТИЧЕСКИ ВСЕ.Заезжай и живи!!!В квартире сделан качественный ремонт,на полу линолеум ,натяжные потолки, надежная новая металлическая входная дверь.&lt;br /&gt;&#13;
+Квартира очень теплая и светлая.Тихие и хорошие соседи.&#13;
+&lt;p&gt;Дополнительные преимущества:&lt;/p&gt;&#13;
+&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;Имеется подвальное помещение с входом непосредственно с кухни &amp;mdash; удобно для хранения картофеля, овощей и домашних заготовок.&lt;/li&gt;&#13;
+&lt;li&gt;Кладовая комната&lt;/li&gt;&#13;
+&lt;li&gt;Хорошая сарайка для хранения вещей и хозяйственного инвентаря.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+Очень выгодное расположение дома ,все рядом:остановки общественного транспорта,магазины,библиотека,детский сад ,Школа № 9.&lt;br /&gt;&#13;
+Юридическая чистота сделки: полная проверка документов по объекту недвижимости, полное сопровождение на всех этапах сбора документов, помощь в их оформлении. Работа с государственными сертификатами и программами: военная ипотека, материнский капитал и другие. Сопровождение сделки до перехода права собственности.&lt;br /&gt;&#13;
+&lt;br /&gt;&#13;
+Все консультации бесплатно.
+id:64156. 
+.</description>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpmhe6dbrkrt9nevBNB2f.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpk489rg3l88lofREy6b0.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/php8ba82hljk1fnecoeklr.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpgulud156v48m675P2OA.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/php6f3c01j853rndfb6Biy.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpj6jgi11e7p478hlSBY8.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpu7toi5se8t5d5ZXK2Zh.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpeh13tevotkhfc9xENvZ.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpqsffsvjva2kfaqbiHBN.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/php43vm5sbmn9hb3vEVIR5.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phphm5dq913ombac0tbjSZ.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpfrfqbfkkjna36RUZGuy.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phppr0fi2g8ta3sbsxseZB.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpuugn55k3hf273hrFbvA.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpj52brfg3kskb6VMXf7i.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phplcskdh71d97gdAePSyT.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phpkkmb0vfkeho06royP8i.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/php43qnbam819sjacKrbWc.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/phplvdno1bmlnfr8Aps6ux.jpeg</picture>
+      <picture>https://progress.vtcrm.ru/uploads/Photos/64156/php1t7i6r4em1bh5Zo0FgJ.jpeg</picture>
+      <coordinates lat="57.626560" lon="39.893822"/>
+      <param name="Офис">Буй</param>
     </offer>
     <offer id="e3e82a13-58fe-4c43-8dfb-1f8e636f9ae8e06478ad-15a2-4b03-96dc-30d30159f747">
       <categoryId>101</categoryId>
